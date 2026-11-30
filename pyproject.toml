@@ -1,0 +1,13 @@
+[project]
+name = "ai-engineering-course"
+version = "0.1.0"
+description = "Coursework for the 24-week AI engineering curriculum"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "matplotlib>=3.9",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+]

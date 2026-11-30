@@ -1,0 +1,33 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+appsettings.*.json
+secrets.json
+
+# --- Conversation exports and raw data (never commit real conversations) ---
+**/data/*
+!**/data/.gitkeep
+*.jsonl
+exports/
+conversations/
+*.conversation.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

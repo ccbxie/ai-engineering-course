@@ -1,0 +1,7 @@
+# Mirror of pyproject.toml for pip users. Keep the two in sync.
+anthropic>=0.40
+jupyterlab>=4.2
+ipykernel>=6.29
+matplotlib>=3.9
+pandas>=2.2
+python-dotenv>=1.0
