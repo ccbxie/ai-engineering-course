@@ -10,7 +10,8 @@ An opinion without a number is not a deliverable.
 
 - **DataCurrentV3 is read-only.** Coursework reads its code and calls the stage assistant / MCP server as a client. Nothing in this repo modifies it.
 - **No real conversation data in git.** Exports go in `weekNN/data/`, which is ignored. Commit derived, aggregated numbers and charts only.
-- **No secrets in git.** Keys live in `.env` (ignored). Copy `.env.example` to start.
+- **Free tools only.** No paid API calls. We use `tiktoken`, the assistant's own usage logs, local open models (Ollama) and free tiers. The first `tiktoken` call downloads its encoding file once, so run it online.
+- **No secrets in git.** Any tokens live in `.env` (ignored).
 
 ## Setup
 
@@ -18,7 +19,6 @@ Requires Python 3.11+. Using [uv](https://docs.astral.sh/uv/) (recommended):
 
 ```bash
 uv sync
-cp .env.example .env        # then fill in ANTHROPIC_API_KEY
 uv run jupyter lab
 ```
 
